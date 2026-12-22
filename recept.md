@@ -1,3 +1,3 @@
-Pecite pri 180 °C.
+Pecite pri 140 °C z ventilacijo.
 
 Čas peke: 15 minut.
