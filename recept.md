@@ -1,3 +1,3 @@
-Pecite pri 160 °C.
+Pecite pri 180 °C.
 
 Čas peke: 15 minut.
